@@ -8,6 +8,12 @@
 
 </div>
 
+## Demonstração interativa
+
+[![Abrir demonstração](https://img.shields.io/badge/Abrir%20demonstração-53658F?style=for-the-badge&logo=github&logoColor=white)](https://mariaito-19.github.io/quadro-kanban-js/)
+
+A demonstração utiliza o arquivo `index.html` e depende da ativação do GitHub Pages. A versão de demonstração utiliza fundos CSS para substituir imagens ausentes; o HTML original permanece intacto.
+
 ## Visão geral
 
 Quadro de tarefas desenvolvido em aula por Maria Fernanda e Thiago. Permite criar tarefas, avançá-las entre colunas e excluí-las.
