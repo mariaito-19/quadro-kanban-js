@@ -32,7 +32,7 @@ Abra [TJavascriptKanban.html](TJavascriptKanban.html) no navegador após baixar 
 
 ## Créditos e limitações
 
-Autores: Maria Fernanda e Thiago. A imagem de fundo `baixados (1).jpg` não foi incluída no material original. Código preservado.
+Autores: Maria Fernanda Ito e Thiago. A imagem de fundo `baixados (1).jpg` não foi incluída no material original. Código preservado.
 
 ---
 
