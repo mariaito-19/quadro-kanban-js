@@ -1,29 +1,37 @@
-![Quadro Kanban](assets/banner.svg)
+<div align="center">
 
-# Quadro Kanban
+<img src="assets/portfolio-banner.svg" width="100%" alt="Quadro Kanban — Organização visual de tarefas" />
 
-<p>
-  <img src="https://img.shields.io/badge/HTML-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="JavaScript" />
-</p>
+<img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
 
-Quadro de tarefas com criação, avanço entre colunas e exclusão, desenvolvido em aula por Maria Fernanda e Thiago.
+<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML · CSS · JavaScript"/>
 
-## Conceitos praticados
+</div>
 
-| Conceito | Aplicação |
-|---|---|
-| Arrays e objetos | Representação das tarefas |
-| Manipulação do DOM | Atualização do quadro na página |
-| Eventos | Inclusão, avanço e exclusão de tarefas |
+## Visão geral
 
-## Como executar e limitações
+Quadro de tarefas desenvolvido em aula por Maria Fernanda e Thiago. Permite criar tarefas, avançá-las entre colunas e excluí-las.
 
-Abra `TJavascriptKanban.html` no navegador. A imagem de fundo `baixados (1).jpg` não foi enviada. O título identifica Maria Fernanda e Thiago como autores.
+## Funcionalidades e conceitos
 
-Código preservado conforme o arquivo enviado.
+| Recurso | Conceito praticado |
+| --- | --- |
+| Criação de tarefas | Arrays e objetos |
+| Atualização do quadro | Manipulação do DOM |
+| Avanço e exclusão | Eventos JavaScript |
+
+## Como executar
+
+Abra [TJavascriptKanban.html](TJavascriptKanban.html) no navegador após baixar ou clonar o repositório.
+
+## Créditos e limitações
+
+Autores: Maria Fernanda e Thiago. A imagem de fundo `baixados (1).jpg` não foi incluída no material original. Código preservado.
 
 ---
 
-<p align="center"><a href="https://github.com/mariaito-19">← Voltar ao perfil</a> · <b>Maria Fernanda Ito</b> · Aprendizado em prática</p>
+<div align="center">
+
+[← Voltar ao portfólio](https://github.com/mariaito-19) · [Currículos](https://github.com/mariaito-19/curriculo)
+
+</div>
