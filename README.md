@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" width="100%" alt="Quadro Kanban — Organização visual de tarefas" />
+<img src="assets/project-showcase.svg" width="100%" alt="Quadro Kanban — Organização visual de tarefas" />
 
 <img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
 
@@ -8,13 +8,13 @@
 
 </div>
 
-## Demonstração interativa
+## ✦ Experimente o projeto
 
 [![Abrir demonstração](https://img.shields.io/badge/Abrir%20demonstração-53658F?style=for-the-badge&logo=github&logoColor=white)](https://mariaito-19.github.io/quadro-kanban-js/)
 
 A demonstração utiliza o arquivo `index.html` e depende da ativação do GitHub Pages. A versão de demonstração utiliza fundos CSS para substituir imagens ausentes; o HTML original permanece intacto.
 
-## Visão geral
+## ✦ Sobre o projeto
 
 Quadro de tarefas desenvolvido em aula por Maria Fernanda e Thiago. Permite criar tarefas, avançá-las entre colunas e excluí-las.
 
@@ -26,7 +26,7 @@ Quadro de tarefas desenvolvido em aula por Maria Fernanda e Thiago. Permite cria
 | Atualização do quadro | Manipulação do DOM |
 | Avanço e exclusão | Eventos JavaScript |
 
-## Como executar
+## ✦ Como executar
 
 Abra [TJavascriptKanban.html](TJavascriptKanban.html) no navegador após baixar ou clonar o repositório.
 
